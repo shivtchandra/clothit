@@ -1,0 +1,13 @@
+# Vercel Cron Configuration
+
+# High priority brands: Every 12 hours
+- path: /api/cron/refresh-high
+  schedule: 0 */12 * * *
+
+# Normal priority brands: Daily at 6 AM UTC
+- path: /api/cron/refresh-normal
+  schedule: 0 6 * * *
+
+# Low priority brands: Weekly on Sunday
+- path: /api/cron/refresh-low
+  schedule: 0 0 * * 0

@@ -1,0 +1,517 @@
+@import "tailwindcss";
+
+/* ============================================
+   TYPEWRITER EDITORIAL DESIGN SYSTEM
+   Print-First, Fashion Catalog Aesthetic
+   ============================================ */
+
+:root {
+  /* Core Colors - STRICT TWO-COLOR SYSTEM */
+  --background: #FFFFFF;
+  --foreground: #111111;
+
+  /* Primary - Near Black */
+  --black: #111111;
+  --black-90: rgba(17, 17, 17, 0.9);
+  --black-80: rgba(17, 17, 17, 0.8);
+  --black-60: rgba(17, 17, 17, 0.6);
+  --black-40: rgba(17, 17, 17, 0.4);
+  --black-20: rgba(17, 17, 17, 0.2);
+  --black-10: rgba(17, 17, 17, 0.1);
+  --black-05: rgba(17, 17, 17, 0.05);
+
+  /* Accent - Charcoal Grey (muted, ink-like) */
+  --accent: #4A4A4A;
+  --accent-dark: #2A2A2A;
+  --accent-light: #6A6A6A;
+
+  /* Backgrounds - Paper Whites */
+  --white: #FFFFFF;
+  --paper-white: #FAFAF8;
+  --warm-white: #F7F7F5;
+
+  /* Borders - Subtle ink lines */
+  --border: rgba(17, 17, 17, 0.12);
+  --border-strong: rgba(17, 17, 17, 0.25);
+
+  /* Shadows - Minimal (print has no shadows) */
+  --shadow-minimal: 0 1px 2px rgba(17, 17, 17, 0.03);
+
+  /* Border Radius - None (print is sharp) */
+  --radius-none: 0px;
+
+  /* Spacing (8pt Grid) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --space-32: 128px;
+
+  /* Transitions - Subtle */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Tailwind Theme */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* ============================================
+   BASE STYLES
+   ============================================ */
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-mono), 'Courier New', monospace;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* ============================================
+   TYPEWRITER TYPOGRAPHY SCALE
+   Monospace, Print-First, Fashion Catalog
+   ============================================ */
+
+.text-hero {
+  font-family: var(--font-mono), monospace;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  /* 40-72px */
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--black);
+  text-transform: uppercase;
+}
+
+.text-display {
+  font-family: var(--font-mono), monospace;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  /* 32-56px */
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  color: var(--black);
+  text-transform: uppercase;
+}
+
+.text-h1 {
+  font-family: var(--font-mono), monospace;
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  /* 24-40px */
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--black);
+}
+
+.text-h2 {
+  font-family: var(--font-mono), monospace;
+  font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+  /* 20-28px */
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 0;
+  color: var(--black);
+}
+
+.text-h3 {
+  font-family: var(--font-mono), monospace;
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  /* 16-20px */
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0;
+  color: var(--black);
+}
+
+.text-body {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.875rem;
+  /* 14px */
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 0;
+  color: var(--black);
+}
+
+.text-small {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.75rem;
+  /* 12px */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+  color: var(--black-80);
+}
+
+.text-caption {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.625rem;
+  /* 10px */
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0.05em;
+  color: var(--black-60);
+  text-transform: uppercase;
+}
+
+.text-body-lg {
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+.text-body {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.text-body-sm {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.text-caption {
+  font-size: 0.75rem;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+}
+
+/* ============================================
+   ANIMATIONS & MICRO-INTERACTIONS
+   ============================================ */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* Animation Classes */
+.animate-fade-in {
+  animation: fadeIn var(--transition-base) forwards;
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp var(--transition-slow) forwards;
+}
+
+.animate-fade-in-down {
+  animation: fadeInDown var(--transition-base) forwards;
+}
+
+.animate-scale-in {
+  animation: scaleIn var(--transition-base) forwards;
+}
+
+.animate-slide-in-left {
+  animation: slideInLeft var(--transition-base) forwards;
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* ============================================
+   REMOVED: Gradients & Glassmorphism
+   Editorial design uses minimal, clean aesthetics
+   ============================================ */
+
+/* ============================================
+   CARD STYLES - Premium & Soft
+   ============================================ */
+
+.card-premium {
+  background: white;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--neutral-100);
+  box-shadow: var(--shadow-md);
+  transition: all var(--transition-base);
+  overflow: hidden;
+}
+
+.card-premium:hover {
+  transform: translateY(-2px) scale(1.01);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--neutral-200);
+}
+
+/* Removed: card-image-overlay - no gradients in editorial design */
+
+/* ============================================
+   BUTTON STYLES - High Contrast
+   ============================================ */
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 28px;
+  font-weight: 600;
+  font-size: 15px;
+  border-radius: var(--radius-full);
+  background: var(--accent-primary);
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-primary:hover {
+  background: var(--accent-dark);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-accent);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-primary:disabled {
+  background: var(--neutral-300);
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 28px;
+  font-weight: 600;
+  font-size: 15px;
+  border-radius: var(--radius-full);
+  background: white;
+  color: var(--neutral-900);
+  border: 1px solid var(--gray-200);
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.btn-secondary:hover {
+  background: var(--neutral-50);
+  border-color: var(--neutral-300);
+}
+
+/* ============================================
+   TAG STYLES
+   ============================================ */
+
+.tag-premium {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: var(--radius-full);
+  background: var(--gray-100);
+  color: var(--gray-600);
+  transition: all var(--transition-fast);
+}
+
+.tag-premium:hover {
+  background: var(--gray-200);
+  color: var(--gray-700);
+}
+
+.badge-sale {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 4px 8px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  border-radius: var(--radius-sm);
+  background: var(--error);
+  color: white;
+}
+
+.badge-new {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 4px 8px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  border-radius: var(--radius-sm);
+  background: var(--success);
+  color: white;
+}
+
+/* ============================================
+   SCROLLBAR
+   ============================================ */
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ============================================
+   HOVER UTILITIES
+   ============================================ */
+
+.hover-lift {
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-xl);
+}
+
+/* ============================================
+   IMAGE UTILITIES
+   ============================================ */
+
+.img-zoom {
+  transition: transform var(--transition-slow);
+}
+
+.group:hover .img-zoom {
+  transform: scale(1.05);
+}
+
+/* ============================================
+   TYPOGRAPHY
+   ============================================ */
+
+.text-display {
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.text-headline {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.text-title {
+  font-size: clamp(1.125rem, 2vw, 1.25rem);
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+/* ============================================
+   SKELETON LOADING
+   ============================================ */
+
+.skeleton {
+  background: linear-gradient(90deg,
+      var(--gray-100) 0%,
+      var(--gray-50) 50%,
+      var(--gray-100) 100%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radius-md);
+}
+
+/* ============================================
+   SECTION BACKGROUNDS
+   ============================================ */
+
+.bg-section-warm {
+  background-color: #faf8f5;
+}
+
+.bg-section-cool {
+  background-color: #f8fafc;
+}
+
+.bg-section-neutral {
+  background-color: var(--gray-50);
+}
