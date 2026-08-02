@@ -1,5 +1,7 @@
 # Fashion Discovery Platform
 
+![Next.js](https://img.shields.io/badge/Next.js-14-black?logo=next.js&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-4169E1?logo=postgresql&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-CSS-06B6D4?logo=tailwindcss&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-green)
+
 > India's fashion discovery engine for Instagram-native D2C brands
 
 A production-ready platform that aggregates 250+ digital-first fashion brands, enables advanced filtering, and redirects traffic to original brand websites.
